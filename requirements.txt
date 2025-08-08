@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sentence-transformers==2.2.2
+qdrant-client
+pydantic
+huggingface_hub==0.16.4
